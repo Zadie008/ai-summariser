@@ -26,6 +26,7 @@ bashnpm run dev
 The app will be running at http://localhost:5173 in your browser.
 
 How to Use
+
 Wait for the AI to be ready — a green "AI Ready" badge will appear at the top of the page after a few seconds.
 Paste your text — copy any article, essay, document, or block of text and paste it into the text box.
 Click Summarize — a loading spinner will appear while the AI processes your text.
